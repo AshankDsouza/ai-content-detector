@@ -1,6 +1,8 @@
 ## Signals
 The signals we will use are: stylometric hueristics and ml model predicting. 
 
+
+
 ### Digital tracing-watermark detection:
 
 This is a detection method which is based on the assumption that ai uses certain unicode/ascii characters that humans would not use due to it being invisble to human being. 
